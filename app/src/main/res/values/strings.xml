@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Ekran Çeviri</string>
+    <string name="service_desc">Ekrandaki yabancı metinleri otomatik algılar ve Türkçe üzerine yansıtır.</string>
+</resources>
